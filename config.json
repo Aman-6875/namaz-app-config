@@ -1,0 +1,8 @@
+{
+  "audioBaseUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy",
+  "reciters": [
+    { "id": "ar.alafasy", "nameBn": "মিশারি রাশিদ আল-আফাসি" }
+  ],
+  "prayerTuning": {},
+  "announcement": null
+}
